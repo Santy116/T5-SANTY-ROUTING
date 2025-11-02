@@ -1,0 +1,32 @@
+# pubspec.yaml
+
+name: t5_santy
+description: "Praktikum Mobile Pertemuan 5"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/samsung.jpg
+    - assets/images/iphone.jpg
+    - assets/images/xiaomi.jpg
+    - assets/images/oneplus.jpg
+    - assets/images/pixel.jpg
+    - assets/images/huawei.jpg
+    - assets/images/oppo.jpg
+    - assets/images/vivo.jpg
+    - assets/images/asus.jpg
+    - assets/images/nothing.jpg
